@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Elavarasan V</title>
+    <link rel="stylesheet" href="assets/style.css?v=2">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
+</head>
+
+<body>
+    <div class="main-container">
+        <!-- Header -->
+        <header class="navbar">
+            <div class="logo">
+                <img src="assets/images/logo.png" alt="E Logo" class="logo-img">
+                <span>Elavarasan <span class="highlight"> V</span></span>
+            </div>
+            <nav class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <!-- Theme Switcher -->
+                <div class="theme-switcher">
+                    <div class="theme-btn neon" onclick="setNeonTheme()" title="Neon Cyan Theme"></div>
+                    <div class="theme-btn cyber" onclick="setTheme('cyber')" title="Cyber Theme"></div>
+                    <div class="theme-btn sunset" onclick="setTheme('sunset')" title="Sunset Theme"></div>
+                    <div class="theme-btn light" onclick="setTheme('light')" title="Light Theme"></div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="greeting">Hello, <span class="highlight">I'm</span></p>
+                <h1 class="name">Elavarasan V</h1>
+                <h2 class="title">B.Tech IT Student | Java Developer | AI Enthusiast</h2>
+                <div class="skill-chips">
+                    <span class="chip">Java Developer</span>
+                    <span class="chip">AI / ML</span>
+                    <span class="chip">SQL / Database</span>
+                    <span class="chip">Cloud Computing</span>
+                </div>
+                <p class="description">
+                    Passionate about building pixel-perfect, high-performance web applications with a focus on AI, cloud
+                    technologies, and modern software architectures.
+                </p>
+                <div class="hero-btns">
+                    <button class="cta-btn"><i class="fa-solid fa-download"></i> Resume</button>
+                    <a href="https://www.linkedin.com/in/elavarasan-v-5b19862a4" target="_blank"
+                        rel="noopener noreferrer" class="outline-btn"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                    <a href="#contact" class="outline-btn">Contact Me</a>
+                </div>
+                <div class="socials">
+                    <span class="socials-label">Connect</span>
+                    <a href="https://www.linkedin.com/in/elavarasan-v-5b19862a4" target="_blank"
+                        rel="noopener noreferrer" class="social-icon"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://github.com/elavarasanv2026-tech" target="_blank" rel="noopener noreferrer"
+                        class="social-icon"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.instagram.com/itz_ela.x63/" target="_blank" rel="noopener noreferrer"
+                        class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <img src="assets/images/profile_new.png" alt="Profile Picture" class="hero-profile-img">
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="about-grid">
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <span class="stat-num">8.05</span>
+                        <span class="stat-label">Current CGPA</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-num">3+</span>
+                        <span class="stat-label">Internships</span>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title">About <span class="highlight">Me</span></h2>
+                    <p class="description">
+                        I am currently pursuing a B.Tech in Information Technology at <strong>JK K Munirajah College of
+                            Technology</strong>. With a strong foundation in web development, AI, cloud computing, and
+                        software testing, I bridge the gap between complex backend logic and elegant frontend
+                        interfaces.
+                    </p>
+                    <p class="description">
+                        My goal is to create software that not only works seamlessly but also delivers meaningful impact
+                        through innovative technologies.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section" id="skills">
+            <div class="section-header">
+                <h2 class="section-title text-center">Core <span class="highlight">Skills</span></h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fa-brands fa-html5 skill-icon" style="color: #e34c26"></i>
+                    <span>HTML</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-css3-alt skill-icon" style="color: #264de4"></i>
+                    <span>CSS</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-brands fa-js skill-icon" style="color: #f7df1e"></i>
+                    <span>JavaScript</span>
+                </div>
+                <div class="skill-card">
+                    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"
+                        alt="Java" class="skill-icon-img">
+                    <span>Java</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-solid fa-database skill-icon" style="color: #00758f"></i>
+                    <span>SQL</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects" id="projects">
+            <div class="section-header">
+                <p class="section-subtitle">Real World <span class="highlight">Solutions</span></p>
+                <h2 class="section-title">My Projects</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="assets/images/project1.png" alt="Plastic Reuse Assistant">
+                    </div>
+                    <div class="project-info">
+                        <h3>Plastic Reuse Assistant</h3>
+                        <p>An intelligent chatbot that helps users identify ways to reuse or recycle plastic items
+                            effectively.</p>
+                        <div class="project-tags">
+                            <span>AI / ML</span>
+                            <span>NLP</span>
+                            <span>Chatbot</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="assets/images/project2.png" alt="Cloud File Sharing">
+                    </div>
+                    <div class="project-info">
+                        <h3>Cloud File Sharing System</h3>
+                        <p>Secure system for uploading and sharing files with automated cloud storage management.</p>
+                        <div class="project-tags">
+                            <span>Backend</span>
+                            <span>SQL</span>
+                            <span>Cloud</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Final Project: Featured Full-Width Card -->
+            <div class="featured-project">
+                <div class="featured-project-img">
+                    <img src="assets/images/project3.png" alt="AI Crop Recommendation System">
+                </div>
+                <div class="featured-project-info">
+                    <span class="featured-badge"><i class="fa-solid fa-star"></i> Final Project</span>
+                    <h3>AI Based Crop Recommendation System for Farmers</h3>
+                    <p>
+                        The system collects <strong>soil and climate data</strong> from the user. The data is analyzed
+                        using an <strong>AI/ML model</strong> to identify suitable crops. Finally, the system recommends
+                        the best crop for the farmer based on the analysis — helping farmers make data-driven decisions
+                        to maximize yield.
+                    </p>
+                    <div class="featured-tech-stack">
+                        <div class="tech-chip"><i class="fa-brands fa-html5" style="color:#e34c26"></i> HTML</div>
+                        <div class="tech-chip"><i class="fa-brands fa-css3-alt" style="color:#264de4"></i> CSS</div>
+                        <div class="tech-chip"><i class="fa-brands fa-js" style="color:#f7df1e"></i> JavaScript</div>
+                        <div class="tech-chip"><i class="fa-brands fa-react" style="color:#61dafb"></i> React.js</div>
+                        <div class="tech-chip"><i class="fa-solid fa-server" style="color:#68a063"></i> Express.js</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="experience" id="experience">
+            <div class="experience-container">
+                <div class="timeline-wrapper">
+                    <h2 class="section-title">Internships & <span class="highlight">Certifications</span></h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="timeline-date">2025</span>
+                            <h3>Full Stack Web Development Intern</h3>
+                            <p>Litz Technologies</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-date">2024</span>
+                            <h3>Artificial Intelligence Intern</h3>
+                            <p>Litz Technologies</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-date">2023</span>
+                            <h3>IoT Intern</h3>
+                            <p>Nxt Gen Solutions</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="certifications">
+                    <h3>Certifications</h3>
+                    <ul class="cert-list">
+                        <li><i class="fa-solid fa-graduation-cap"></i> Microsoft: AI to be Aware</li>
+                        <li><i class="fa-solid fa-certificate"></i> Full Stack Development: NoviTech R&D</li>
+                    </ul>
+                    <div class="activities">
+                        <h3>Activities</h3>
+                        <ul class="activity-list">
+                            <li><i class="fa-solid fa-users"></i> Workshop: AI in Modern Industries</li>
+                            <li><i class="fa-solid fa-heart"></i> NSS Volunteer</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="contact-card">
+                <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <a href="tel:+919342076428" style="color:inherit;text-decoration:none;">+91 9342076428</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>elavarasanv@example.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-brands fa-linkedin"></i>
+                        <a href="https://www.linkedin.com/in/elavarasan-v-5b19862a4" target="_blank"
+                            rel="noopener noreferrer"
+                            style="color:inherit;text-decoration:none;">linkedin.com/in/elavarasan-v-5b19862a4</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Erode, Tamil Nadu, India</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        function setTheme(theme) {
+            document.documentElement.setAttribute('data-theme', theme);
+            localStorage.setItem('portfolio-theme', theme);
+            updateThemeButtons(theme);
+        }
+
+        function setNeonTheme() {
+            document.documentElement.removeAttribute('data-theme');
+            localStorage.setItem('portfolio-theme', 'neon');
+            updateThemeButtons('neon');
+        }
+
+        function updateThemeButtons(activeTheme) {
+            document.querySelectorAll('.theme-btn').forEach(btn => {
+                btn.classList.remove('active-btn');
+                if (btn.classList.contains(activeTheme)) {
+                    btn.classList.add('active-btn');
+                }
+            });
+        }
+
+        const savedTheme = localStorage.getItem('portfolio-theme') || 'neon';
+        if (savedTheme !== 'neon') {
+            setTheme(savedTheme);
+        } else {
+            setNeonTheme();
+        }
+
+        const navLinks = document.querySelectorAll('.nav-links a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                navLinks.forEach(l => l.classList.remove('active'));
+                link.classList.add('active');
+            });
+        });
+    </script>
+</body>
+
+</html>
